@@ -1,5 +1,5 @@
 {% set name = "url-normalize" %}
-{% set version = "4.0.0" %}
+{% set version = "4.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 52ad9004d6278ea4b581f1cf2f4d016c4873bf3d81fd749b7472ac0206355d05
+  sha256: 3e689a0a37ca780e60c119b8d17b104780da207f05e4dbb3aaffaab8cf9de2ba
 
 build:
   noarch: python
